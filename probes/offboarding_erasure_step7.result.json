@@ -1,0 +1,14 @@
+{
+ "inspeximus": "3.26.0",
+ "n_leaver_notes": 25,
+ "n_stayer_notes": 25,
+ "control_scan_canaries_found_before": 25,
+ "erased": 26,
+ "summary_erased": true,
+ "recall_leaks_after": 0,
+ "stayer_notes_recalled_after": 25,
+ "scan_after_ok": true,
+ "scan_after_findings_by_kind": {},
+ "scan_after_files_checked": 3,
+ "certificate_erased_ids": 26
+}
