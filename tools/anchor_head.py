@@ -133,8 +133,60 @@ def stamp(url, out):
     return 0
 
 
+def _attestations(receipt):
+    """Read a receipt's attestations without a Bitcoin node, which the reference client requires.
+
+    `ots verify` validates a Bitcoin attestation only by asking a LOCAL bitcoind for the block
+    header (otsclient/cmds.py: "Could not connect to local Bitcoin node", then continue, then a
+    non-zero exit). A GitHub runner has no node, so a check built on that exit code can never say
+    ANCHORED: all five receipts here carried real Bitcoin attestations for 68 days while the index
+    said PENDING. Reading the receipt is offline and exact; whether the named block really commits
+    to the digest is then checked against a public explorer below, and that check is named in the
+    index rather than assumed.
+    """
+    from opentimestamps.core.notary import BitcoinBlockHeaderAttestation, PendingAttestation
+    from opentimestamps.core.serialize import StreamDeserializationContext
+    from opentimestamps.core.timestamp import DetachedTimestampFile
+    with open(receipt, "rb") as fh:
+        detached = DetachedTimestampFile.deserialize(StreamDeserializationContext(fh))
+    mined, promises = [], 0
+    for msg, att in detached.timestamp.all_attestations():
+        if isinstance(att, BitcoinBlockHeaderAttestation):
+            # The attested message is the block's merkleroot, byte-reversed from explorer order.
+            mined.append((att.height, msg[::-1].hex()))
+        elif isinstance(att, PendingAttestation):
+            promises += 1
+    return sorted(mined), promises
+
+
+# Two explorers run by different parties. One agreeing is enough to turn a receipt into an anchor;
+# the index names which one answered, so a reader who distrusts it can check the height themselves.
+EXPLORERS = (
+    ("mempool.space", "https://mempool.space/api/block-height/%d", "https://mempool.space/api/block/%s"),
+    ("blockstream.info", "https://blockstream.info/api/block-height/%d", "https://blockstream.info/api/block/%s"),
+)
+
+
+def _block(height):
+    """Return (explorer, hash, merkleroot, unix_time) for a height, or None if none answered."""
+    for name, by_height, by_hash in EXPLORERS:
+        try:
+            h = fetch(by_height % height).decode().strip()
+            blk = json.loads(fetch(by_hash % h))
+            return name, blk["id"], blk["merkle_root"], blk["timestamp"]
+        except Exception:                                        # noqa: BLE001 - try the next one
+            continue
+    return None
+
+
 def upgrade(out):
-    """Turn calendar promises into Bitcoin attestations, and mark only the ones that verify."""
+    """Turn calendar promises into Bitcoin attestations, and say which of four things is true.
+
+    PENDING, ANCHORED, UNCHECKED and MISMATCH were one value before, because the only test was an
+    exit code that a runner without a Bitcoin node can never make zero. An anchor we hold and an
+    anchor we cannot check are different claims, and so is a receipt that names a block whose
+    merkleroot does not match it.
+    """
     index = _load_index(out)
     changed = 0
     for a in index["anchors"]:
@@ -143,22 +195,45 @@ def upgrade(out):
             a["status"] = "MISSING"
             continue
         _ots(["upgrade", receipt])                               # a no-op while it is unmined
-        code, output = _ots(["verify", receipt])
-        # The client names the block it found. An unmined receipt exits non-zero and says "Pending
-        # confirmation", so only the first of these counts as an anchor.
-        if code == 0 and "Bitcoin block" in output:
-            block = output.split("Bitcoin block")[1].split()[0].strip()
-            if a.get("status") != "ANCHORED" or a.get("bitcoin_block") != block:
+        mined, promises = _attestations(receipt)
+        a["calendar_promises"] = promises
+        # Captured before any branch sets it: a counter that skips one outcome undercounts, and a
+        # progress number of our own that is wrong is worse than no number.
+        was = a.get("status"), a.get("bitcoin_block")
+        if not mined:
+            a["status"] = "PENDING"                              # calendars only: asked, not proved
+            if was != (a["status"], a.get("bitcoin_block")):
                 changed += 1
-            a["status"] = "ANCHORED"
-            a["bitcoin_block"] = block
-            a["verified_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+            continue
+        height, merkleroot = mined[0]                            # the earliest block that attests
+        found = _block(height)
+        if found is None:
+            a["status"] = "UNCHECKED"                            # we hold it, we could not check it
+            a["bitcoin_block"] = height
+        elif found[2] != merkleroot:
+            a["status"] = "MISMATCH"                             # the receipt names a block it is not in
+            a["bitcoin_block"] = height
+            a["checked_against"] = found[0]
+            a["explorer_merkleroot"] = found[2]
+            a["receipt_merkleroot"] = merkleroot
         else:
-            a["status"] = "PENDING"
+            a["status"] = "ANCHORED"
+            a["bitcoin_block"] = height
+            a["bitcoin_block_hash"] = found[1]
+            a["bitcoin_merkleroot"] = merkleroot
+            a["bitcoin_block_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(found[3]))
+            a["checked_against"] = found[0]
+            a["verified_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        if was != (a.get("status"), a.get("bitcoin_block")):
+            changed += 1
     _save_index(out, index)
-    n = sum(1 for a in index["anchors"] if a.get("status") == "ANCHORED")
-    print("anchors: %d of %d confirmed in Bitcoin (%d newly)" % (n, len(index["anchors"]), changed))
-    return 0
+    counts = {}
+    for a in index["anchors"]:
+        counts[a.get("status")] = counts.get(a.get("status"), 0) + 1
+    print("anchors: %d of %d confirmed in Bitcoin (%d changed)  %s"
+          % (counts.get("ANCHORED", 0), len(index["anchors"]), changed,
+             ", ".join("%s=%d" % kv for kv in sorted(counts.items()))))
+    return 1 if counts.get("MISMATCH") else 0
 
 
 def main(argv=None):
