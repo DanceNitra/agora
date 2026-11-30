@@ -16,7 +16,7 @@
       "status": "ANCHORED",
       "sth_hash": "a12c95bbcee45986fc702fa6e522544b36d51712df382885e8257449914bf72e",
       "store_id": "scitt:484521889f77b987",
-      "verified_utc": "2026-11-29T14:33:48Z",
+      "verified_utc": "2026-11-30T17:26:38Z",
       "writes_tip": "ea1864749e1c106324a9b4d62fd96370057d9084804b7422022b77e5ffc186ca"
     },
     {
@@ -35,7 +35,7 @@
       "status": "ANCHORED",
       "sth_hash": "bbe0a51aad300c6e662bf9023e9c63136cee64ea9a1b5d7c226111dbaafa2b50",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-11-29T14:33:48Z",
+      "verified_utc": "2026-11-30T17:26:39Z",
       "writes_tip": "70c9ee1ea657984fa0e6fd9c80e80e82d53b4ec112098ad91b8dc9e11479c4e9"
     },
     {
@@ -54,7 +54,7 @@
       "status": "ANCHORED",
       "sth_hash": "94825f8d39f45c3e200ea0659043a743cba671eb8a91ef6e0b44f0b26c0b8a97",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-11-29T14:33:49Z",
+      "verified_utc": "2026-11-30T17:26:39Z",
       "writes_tip": "8d9fdfa3468231f36119515cf14a25bf4a5f03cee5c1e28215fdb63e8af7a867"
     },
     {
@@ -73,21 +73,40 @@
       "status": "ANCHORED",
       "sth_hash": "c5aa42ea615c977b84124aa2fa2d2e5513b3e32b75c038ec85b5eeddee156cb4",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-11-29T14:33:52Z",
+      "verified_utc": "2026-11-30T17:26:40Z",
       "writes_tip": "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
     },
     {
+      "bitcoin_block": 978082,
+      "bitcoin_block_hash": "000000000000000000009ac21c3a4572a2753974f8a9149ea06699d6509621c7",
+      "bitcoin_block_utc": "2026-11-29T14:40:53Z",
+      "bitcoin_merkleroot": "c87228323e7ae5482fd30f0f88119d5dad02a0d56697c63391b994c965663fc6",
       "calendar_promises": 4,
+      "checked_against": "mempool.space",
       "head_sha256": "81a6307b0e7dd372e3beda972ef6113eb2d7d904174c014caa13332640fe5c21",
       "log": "https://dancenitra.github.io/inspeximus-log",
       "n_writes": 131,
       "receipt": "scitt_1c109c1a502791ea/131-f69f733a85f1bf2f.head.json.ots",
       "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
       "stamped_utc": "2026-11-29T14:33:46Z",
-      "status": "PENDING",
+      "status": "ANCHORED",
       "sth_hash": "8d00acee7c6ab99f1768066aebba5b448e1c14776bf0e1cb8e63c6a207037cec",
       "store_id": "scitt:1c109c1a502791ea",
+      "verified_utc": "2026-11-30T17:26:43Z",
       "writes_tip": "f69f733a85f1bf2f626a282aec3ea32b19ceadd7401e5f07eff3a136b6cf8987"
+    },
+    {
+      "calendar_promises": 4,
+      "head_sha256": "e7bcc7d94f26adbc58b97cb34e131dfe1c1554ada85463ce318cacd195796bdf",
+      "log": "https://dancenitra.github.io/inspeximus-log",
+      "n_writes": 141,
+      "receipt": "scitt_1c109c1a502791ea/141-169364a202fd1fac.head.json.ots",
+      "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
+      "stamped_utc": "2026-11-30T17:26:37Z",
+      "status": "PENDING",
+      "sth_hash": "6f2e300f89509161bc66213167926a297f7ad59cd3cb8082607dec6b767598e9",
+      "store_id": "scitt:1c109c1a502791ea",
+      "writes_tip": "169364a202fd1facaa3aa40f4c4118f4d8b2542d77aeca141a07ba5983c1e61d"
     },
     {
       "bitcoin_block": 968177,
@@ -105,7 +124,7 @@
       "status": "ANCHORED",
       "sth_hash": "1e9de2b67ba94ade3424f5980763290209e10ad1592c3daeceb279698a86396f",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-11-29T14:33:55Z",
+      "verified_utc": "2026-11-30T17:26:45Z",
       "writes_tip": "2c1855934ea7da72823e234e9ce930f507c199f9475d5705971ad2a57e6802b1"
     },
     {
@@ -124,7 +143,7 @@
       "status": "ANCHORED",
       "sth_hash": "c30b191d76a538261c41830ca9a4724a9d4bef4164bb2a5f345522cd93d5d631",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-11-29T14:33:56Z",
+      "verified_utc": "2026-11-30T17:26:45Z",
       "writes_tip": "fe1d91c1a24baf73d8f60ce43856f208fd10977fc60bf552c446a8562a1d1f54"
     }
   ],
