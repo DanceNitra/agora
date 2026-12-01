@@ -42,8 +42,8 @@ META = {
         "slug": "a-status-nobody-earned",
         "title": "Our claims table certified five rows it had never run, and the number it "
                  "certified was a draw from a distribution",
-        "title_sk": "Nasa tabulka tvrdeni certifikovala pat riadkov, ktore nikdy nespustila, a "
-                    "cislo, ktore certifikovala, bolo losom z rozdelenia",
+        "title_sk": "Naša tabuľka tvrdení certifikovala päť riadkov, ktoré nikdy nespustila, a "
+                    "číslo, ktoré certifikovala, bolo losom z rozdelenia",
         "desc": "An outside reader ran the command five rows of our published claims table cite "
                 "and it died before argument handling, under a status promising it needed only "
                 "dependencies. Nothing checked whether a REPRODUCIBLE command could start. Then "
@@ -51,16 +51,17 @@ META = {
                 "the shared gpt-4o-mini judge scores them 0.75 x26, 0.70 x2, 0.80 x2 at "
                 "temperature 0.0. Re-running one judge moves the figure as much as changing the "
                 "judge does, and no judge ever answered that the superseded value was current.",
-        "desc_sk": "Externy citatel spustil prikaz, ktory cituje pat riadkov nasej publikovanej "
-                   "tabulky tvrdeni, a spadol este pred spracovanim argumentov -- pod statusom, "
-                   "ktory slubuje, ze staci doinstalovat zavislosti. Nic neoverovalo, ci sa "
-                   "REPRODUCIBLE prikaz vobec da spustit. Potom to cislo: ulozisko vrati "
-                   "bajt-identicke kontexty v 20 behoch, kym zdielany sudca gpt-4o-mini im da "
-                   "0,75 x26, 0,70 x2, 0,80 x2 pri temperature 0,0. Opakovany beh jedneho sudcu "
-                   "posunie cislo rovnako ako vymena sudcu.",
+        "desc_sk": "Externý čitateľ spustil príkaz, na ktorý sa odvoláva päť riadkov našej publikovanej "
+                   "tabuľky tvrdení, a spadol ešte pred spracovaním argumentov -- pod statusom, "
+                   "ktorý sľubuje, že stačí doinštalovať závislosti. Nič neoverovalo, či sa "
+                   "REPRODUCIBLE príkaz vôbec dá spustiť. Potom to číslo: úložisko vráti "
+                   "bajt-identické kontexty v 20 behoch, kým zdieľaný sudca gpt-4o-mini im dá "
+                   "0,75 x26, 0,70 x2, 0,80 x2 pri temperature 0,0. Opakovaný beh jedného sudcu "
+                   "posunie číslo rovnako ako výmena sudcu, a žiadny sudca nikdy "
+                   "neodpovedal, že prekonaná hodnota je aktuálna.",
         "date": "2026-08-22", "modified": "2026-08-22",
         "tags": "Benchmarks · LLM-as-judge · Measurement · Reproducibility · Agent memory",
-        "tags_sk": "Benchmarky · LLM ako sudca · Meranie · Reprodukovatelnost · Agentska pamat",
+        "tags_sk": "Benchmarky · LLM ako sudca · Meranie · Reprodukovateľnosť · Agentská pamäť",
         "kicker": "Measurement · self-audit", "kicker_sk": "Meranie · sebaaudit",
     },
     "provenance-field-one-value": {
