@@ -9,6 +9,7 @@ the bias/failure), crisp at any DPI, with smooth curves, gradient fills, gridlin
 from __future__ import annotations
 import json
 from pathlib import Path
+from site_icon import ICON_LINK  # one icon for the whole site; see tools/site_icon.py
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "agora_output" / "_hothand_data.json").read_text(encoding="utf-8"))
@@ -133,7 +134,7 @@ def chart_flip():
 def page():
     return f'''<!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
-<link rel="icon" type="image/svg+xml" href="https://dancenitra.github.io/agora/favicon.svg"><meta name="viewport" content="width=device-width, initial-scale=1">
+''' + ICON_LINK + f'''<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The hot hand, in code &middot; deep dive &middot; Agora</title>
 <meta name="description" content="A runnable deep dive into the hot-hand fallacy: the canonical estimator is biased on a fair coin, the bias grows toward the operating point, and a measured zero hides a real +8-point streak effect.">
 <link rel="canonical" href="{SITE}/posts/deep-dive-hot-hand.html">

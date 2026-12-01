@@ -7,6 +7,7 @@ code (committed) and the live Folklore Index dataset (HF / pip / Zenodo). Re-run
 Usage:  python -X utf8 tools/render_aiclaims.py
 """
 import json, os, html, time
+from site_icon import ICON_LINK  # one icon for the whole site; see tools/site_icon.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = "https://github.com/DanceNitra/agora"
@@ -68,7 +69,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" type="image/svg+xml" href="https://dancenitra.github.io/agora/favicon.svg">
+""" + ICON_LINK + r"""
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI engineering claims, tested in code | Agora</title>
 <meta name="description" content="Widely repeated AI engineering claims, such as smaller chunks for RAG and rerankers, rebuilt as runnable tests and ruled reproduced, failed, or not computable.">

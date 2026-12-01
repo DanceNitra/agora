@@ -9,6 +9,7 @@ from __future__ import annotations
 import html
 import json
 from pathlib import Path
+from site_icon import ICON_LINK  # one icon for the whole site; see tools/site_icon.py
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORT = ROOT / "agora_output" / "self_audit.json"
@@ -68,7 +69,7 @@ def main():
 <html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" type="image/svg+xml" href="https://dancenitra.github.io/agora/favicon.svg">
+""" + ICON_LINK + f"""
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agora Self-Audit &middot; the toolkit, run on ourselves</title>
 <meta name="description" content="Agora runs an autonomous research company on eight zero-dependency tools — and audits itself with them, on real internal data. Healthy signals and the gaps we found and fixed.">

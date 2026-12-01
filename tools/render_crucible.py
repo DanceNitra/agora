@@ -25,6 +25,7 @@ import re
 import subprocess
 import time
 from pathlib import Path
+from site_icon import ICON_LINK  # one icon for the whole site; see tools/site_icon.py
 
 ROOT = Path(__file__).resolve().parents[1]
 REPS = ROOT / "server" / ".replications.json"
@@ -460,7 +461,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <script>document.documentElement.className+=' js';</script>
 <meta charset="utf-8">
-<link rel="icon" type="image/svg+xml" href="https://dancenitra.github.io/agora/favicon.svg">
+""" + ICON_LINK + r"""
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Crucible: scientific claims rebuilt in code | Agora</title>
 <meta name="description" content="A public ledger of scientific and technical claims rebuilt as minimal computational models and tested in code: {R} reproduced, {F} failed, {NCT} not-computable, {RT} retracted by us ({total} verdicts). Every verdict ships runnable code and a measured number.">
