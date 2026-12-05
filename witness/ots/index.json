@@ -16,7 +16,7 @@
       "status": "ANCHORED",
       "sth_hash": "a12c95bbcee45986fc702fa6e522544b36d51712df382885e8257449914bf72e",
       "store_id": "scitt:484521889f77b987",
-      "verified_utc": "2026-12-04T06:21:16Z",
+      "verified_utc": "2026-12-05T14:42:21Z",
       "writes_tip": "ea1864749e1c106324a9b4d62fd96370057d9084804b7422022b77e5ffc186ca"
     },
     {
@@ -35,7 +35,7 @@
       "status": "ANCHORED",
       "sth_hash": "bbe0a51aad300c6e662bf9023e9c63136cee64ea9a1b5d7c226111dbaafa2b50",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-04T06:21:16Z",
+      "verified_utc": "2026-12-05T14:42:22Z",
       "writes_tip": "70c9ee1ea657984fa0e6fd9c80e80e82d53b4ec112098ad91b8dc9e11479c4e9"
     },
     {
@@ -54,7 +54,7 @@
       "status": "ANCHORED",
       "sth_hash": "94825f8d39f45c3e200ea0659043a743cba671eb8a91ef6e0b44f0b26c0b8a97",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-04T06:21:17Z",
+      "verified_utc": "2026-12-05T14:42:22Z",
       "writes_tip": "8d9fdfa3468231f36119515cf14a25bf4a5f03cee5c1e28215fdb63e8af7a867"
     },
     {
@@ -73,7 +73,7 @@
       "status": "ANCHORED",
       "sth_hash": "c5aa42ea615c977b84124aa2fa2d2e5513b3e32b75c038ec85b5eeddee156cb4",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-04T06:21:18Z",
+      "verified_utc": "2026-12-05T14:42:23Z",
       "writes_tip": "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
     },
     {
@@ -92,7 +92,7 @@
       "status": "ANCHORED",
       "sth_hash": "8d00acee7c6ab99f1768066aebba5b448e1c14776bf0e1cb8e63c6a207037cec",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-04T06:21:18Z",
+      "verified_utc": "2026-12-05T14:42:23Z",
       "writes_tip": "f69f733a85f1bf2f626a282aec3ea32b19ceadd7401e5f07eff3a136b6cf8987"
     },
     {
@@ -111,21 +111,40 @@
       "status": "ANCHORED",
       "sth_hash": "6f2e300f89509161bc66213167926a297f7ad59cd3cb8082607dec6b767598e9",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-04T06:21:19Z",
+      "verified_utc": "2026-12-05T14:42:24Z",
       "writes_tip": "169364a202fd1facaa3aa40f4c4118f4d8b2542d77aeca141a07ba5983c1e61d"
     },
     {
+      "bitcoin_block": 978720,
+      "bitcoin_block_hash": "0000000000000000000125f710030928e2e224b6fdbec4c49d02f58c36c7afa7",
+      "bitcoin_block_utc": "2026-12-04T06:40:11Z",
+      "bitcoin_merkleroot": "4674815391054432c76fecad8336817edd1f7bddddd26655cd110965b2ebcb06",
       "calendar_promises": 4,
+      "checked_against": "mempool.space",
       "head_sha256": "0f197a34a7cde80830a875cfaefc599c1ceb7367cef23e756a6862dab8afb6c2",
       "log": "https://dancenitra.github.io/inspeximus-log",
       "n_writes": 146,
       "receipt": "scitt_1c109c1a502791ea/146-3566e525ed33d445.head.json.ots",
       "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
       "stamped_utc": "2026-12-04T06:21:14Z",
-      "status": "PENDING",
+      "status": "ANCHORED",
       "sth_hash": "484219230fee077da43c55b9759bbe17cfa1f37e0ae3e6a745391738ce25e676",
       "store_id": "scitt:1c109c1a502791ea",
+      "verified_utc": "2026-12-05T14:42:27Z",
       "writes_tip": "3566e525ed33d445485c2aa35b1b9a1e7e52a22681a6df90cd14045df7f0d3c5"
+    },
+    {
+      "calendar_promises": 4,
+      "head_sha256": "405eed14d2dedead408b34ce92f0f7959825ab7178663b059b76186757c1bb67",
+      "log": "https://dancenitra.github.io/inspeximus-log",
+      "n_writes": 149,
+      "receipt": "scitt_1c109c1a502791ea/149-e49bc29ac355f380.head.json.ots",
+      "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
+      "stamped_utc": "2026-12-05T14:42:21Z",
+      "status": "PENDING",
+      "sth_hash": "68378c593fa393b4ccaa503fa92666bd07d749377d5263821542d2f67d71d9d2",
+      "store_id": "scitt:1c109c1a502791ea",
+      "writes_tip": "e49bc29ac355f380dd1800282828c4aeb28a318326fb26ccab1e53c538c99595"
     },
     {
       "bitcoin_block": 968177,
@@ -143,7 +162,7 @@
       "status": "ANCHORED",
       "sth_hash": "1e9de2b67ba94ade3424f5980763290209e10ad1592c3daeceb279698a86396f",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-12-04T06:21:22Z",
+      "verified_utc": "2026-12-05T14:42:31Z",
       "writes_tip": "2c1855934ea7da72823e234e9ce930f507c199f9475d5705971ad2a57e6802b1"
     },
     {
@@ -162,7 +181,7 @@
       "status": "ANCHORED",
       "sth_hash": "c30b191d76a538261c41830ca9a4724a9d4bef4164bb2a5f345522cd93d5d631",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-12-04T06:21:22Z",
+      "verified_utc": "2026-12-05T14:42:31Z",
       "writes_tip": "fe1d91c1a24baf73d8f60ce43856f208fd10977fc60bf552c446a8562a1d1f54"
     }
   ],
