@@ -16,7 +16,7 @@
       "status": "ANCHORED",
       "sth_hash": "a12c95bbcee45986fc702fa6e522544b36d51712df382885e8257449914bf72e",
       "store_id": "scitt:484521889f77b987",
-      "verified_utc": "2026-12-16T01:32:54Z",
+      "verified_utc": "2026-12-16T16:19:16Z",
       "writes_tip": "ea1864749e1c106324a9b4d62fd96370057d9084804b7422022b77e5ffc186ca"
     },
     {
@@ -35,7 +35,7 @@
       "status": "ANCHORED",
       "sth_hash": "bbe0a51aad300c6e662bf9023e9c63136cee64ea9a1b5d7c226111dbaafa2b50",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:55Z",
+      "verified_utc": "2026-12-16T16:19:17Z",
       "writes_tip": "70c9ee1ea657984fa0e6fd9c80e80e82d53b4ec112098ad91b8dc9e11479c4e9"
     },
     {
@@ -54,7 +54,7 @@
       "status": "ANCHORED",
       "sth_hash": "94825f8d39f45c3e200ea0659043a743cba671eb8a91ef6e0b44f0b26c0b8a97",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:55Z",
+      "verified_utc": "2026-12-16T16:19:18Z",
       "writes_tip": "8d9fdfa3468231f36119515cf14a25bf4a5f03cee5c1e28215fdb63e8af7a867"
     },
     {
@@ -73,7 +73,7 @@
       "status": "ANCHORED",
       "sth_hash": "c5aa42ea615c977b84124aa2fa2d2e5513b3e32b75c038ec85b5eeddee156cb4",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:56Z",
+      "verified_utc": "2026-12-16T16:19:19Z",
       "writes_tip": "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
     },
     {
@@ -92,7 +92,7 @@
       "status": "ANCHORED",
       "sth_hash": "8d00acee7c6ab99f1768066aebba5b448e1c14776bf0e1cb8e63c6a207037cec",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:56Z",
+      "verified_utc": "2026-12-16T16:19:19Z",
       "writes_tip": "f69f733a85f1bf2f626a282aec3ea32b19ceadd7401e5f07eff3a136b6cf8987"
     },
     {
@@ -111,7 +111,7 @@
       "status": "ANCHORED",
       "sth_hash": "6f2e300f89509161bc66213167926a297f7ad59cd3cb8082607dec6b767598e9",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:57Z",
+      "verified_utc": "2026-12-16T16:19:20Z",
       "writes_tip": "169364a202fd1facaa3aa40f4c4118f4d8b2542d77aeca141a07ba5983c1e61d"
     },
     {
@@ -130,7 +130,7 @@
       "status": "ANCHORED",
       "sth_hash": "484219230fee077da43c55b9759bbe17cfa1f37e0ae3e6a745391738ce25e676",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:57Z",
+      "verified_utc": "2026-12-16T16:19:21Z",
       "writes_tip": "3566e525ed33d445485c2aa35b1b9a1e7e52a22681a6df90cd14045df7f0d3c5"
     },
     {
@@ -149,7 +149,7 @@
       "status": "ANCHORED",
       "sth_hash": "68378c593fa393b4ccaa503fa92666bd07d749377d5263821542d2f67d71d9d2",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:58Z",
+      "verified_utc": "2026-12-16T16:19:22Z",
       "writes_tip": "e49bc29ac355f380dd1800282828c4aeb28a318326fb26ccab1e53c538c99595"
     },
     {
@@ -168,7 +168,7 @@
       "status": "ANCHORED",
       "sth_hash": "d6a3a50ecb34b11bfdbac2a9b0c1419d13f8b797ce1ebaf09f34e9dcc11b9e4e",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:58Z",
+      "verified_utc": "2026-12-16T16:19:23Z",
       "writes_tip": "96efc6b24f1e379f55f4d05f4f94e1f799dbc046792e39fa0b21972e0e225c21"
     },
     {
@@ -187,7 +187,7 @@
       "status": "ANCHORED",
       "sth_hash": "8b5ee1a1c89b201c2b95db8dbafaa92136bcb5b227b1928d61a5df6c3b10d458",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:59Z",
+      "verified_utc": "2026-12-16T16:19:23Z",
       "writes_tip": "4823c137931a1b827d16eeb39c296476186eb28a896aeb97a404b791881d88e6"
     },
     {
@@ -206,7 +206,7 @@
       "status": "ANCHORED",
       "sth_hash": "d44a8ef58008f946228dde6bf6a1e3e95250c41eaec8ed2d0f561e4b1bdb3047",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:32:59Z",
+      "verified_utc": "2026-12-16T16:19:24Z",
       "writes_tip": "6ebdbb3fb51c966f991850ff8b05d61200d010512b314187b6bf274d0e93344e"
     },
     {
@@ -225,7 +225,7 @@
       "status": "ANCHORED",
       "sth_hash": "609a96bb5171cc6992843b149d02e8a137f6af3ab27be158637faf9e5dc8fd55",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:33:00Z",
+      "verified_utc": "2026-12-16T16:19:25Z",
       "writes_tip": "143d601da76fd60cb80a40f063ddae5e53977c926b57e78c34b7faf5c1477a7a"
     },
     {
@@ -244,7 +244,7 @@
       "status": "ANCHORED",
       "sth_hash": "2adf6c27c73583301b53285af03d9d20823b8db2fad98789f19b54126ac18e15",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:33:00Z",
+      "verified_utc": "2026-12-16T16:19:26Z",
       "writes_tip": "29cd2dd0db99bb256685f3520767b284e7238b5a07230481198d749a95a42b97"
     },
     {
@@ -263,7 +263,7 @@
       "status": "ANCHORED",
       "sth_hash": "8eb99bf42fc9b7e3581fe9094f2328013186d179e5e4535dbfcf72e730a1890c",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:33:01Z",
+      "verified_utc": "2026-12-16T16:19:27Z",
       "writes_tip": "09dbd2eea0bf6e6ee9e1d41fec5b2fff8249b2dc8cea1d4fa7e2aae85aea1115"
     },
     {
@@ -282,21 +282,40 @@
       "status": "ANCHORED",
       "sth_hash": "45e3623f43b5bc324043f3af5b565cbd5b2fc052680708b8a60cfc47bb75afc1",
       "store_id": "scitt:1c109c1a502791ea",
-      "verified_utc": "2026-12-16T01:33:03Z",
+      "verified_utc": "2026-12-16T16:19:27Z",
       "writes_tip": "1745d35126cfdaec41cefe8ce70dc89c56208fe907f9839c02e008970f0f981f"
     },
     {
+      "bitcoin_block": 980350,
+      "bitcoin_block_hash": "000000000000000000015f51a7376f946e083300efbcc99d47e291c43e829e26",
+      "bitcoin_block_utc": "2026-12-16T01:48:51Z",
+      "bitcoin_merkleroot": "635a0d1af612ac7c845c4c90c50f031b0d67b9aa112bc62693310dd19dde0b65",
       "calendar_promises": 4,
+      "checked_against": "mempool.space",
       "head_sha256": "1971167197eba65e5cb313f08c84790f28a7dbe2529b2c752de813709b0218a1",
       "log": "https://dancenitra.github.io/inspeximus-log",
       "n_writes": 219,
       "receipt": "scitt_1c109c1a502791ea/219-cd6444a0068c7b3e.head.json.ots",
       "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
       "stamped_utc": "2026-12-16T01:32:53Z",
-      "status": "PENDING",
+      "status": "ANCHORED",
       "sth_hash": "9df38a226c5dcf49ac7470e45b7a5b5aa3bab0cdf3367097af6d781c8aafc84e",
       "store_id": "scitt:1c109c1a502791ea",
+      "verified_utc": "2026-12-16T16:19:30Z",
       "writes_tip": "cd6444a0068c7b3ec070f303391ced5ec1e7176ab041a032cfcc4bbefc94167c"
+    },
+    {
+      "calendar_promises": 4,
+      "head_sha256": "f7785411682a582cc2f5c6369826720952dc9b25aa9e35bf9466ecba0bbd6043",
+      "log": "https://dancenitra.github.io/inspeximus-log",
+      "n_writes": 221,
+      "receipt": "scitt_1c109c1a502791ea/221-4719a4f06bde0396.head.json.ots",
+      "scope": "Proves these head bytes existed before the Bitcoin block named once upgraded. Says nothing about whether any entry is true, and cannot see a history shown to somebody else.",
+      "stamped_utc": "2026-12-16T16:19:15Z",
+      "status": "PENDING",
+      "sth_hash": "59d3205b5fb5472211fc73a7cce394809eb634ad915568129608937590f27d9b",
+      "store_id": "scitt:1c109c1a502791ea",
+      "writes_tip": "4719a4f06bde03967787d95f21363b1e70fc575fefaa6e996abe24e4a79a8b25"
     },
     {
       "bitcoin_block": 968177,
@@ -314,7 +333,7 @@
       "status": "ANCHORED",
       "sth_hash": "1e9de2b67ba94ade3424f5980763290209e10ad1592c3daeceb279698a86396f",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-12-16T01:33:06Z",
+      "verified_utc": "2026-12-16T16:19:32Z",
       "writes_tip": "2c1855934ea7da72823e234e9ce930f507c199f9475d5705971ad2a57e6802b1"
     },
     {
@@ -333,7 +352,7 @@
       "status": "ANCHORED",
       "sth_hash": "c30b191d76a538261c41830ca9a4724a9d4bef4164bb2a5f345522cd93d5d631",
       "store_id": "scitt:4367a1480474b121",
-      "verified_utc": "2026-12-16T01:33:06Z",
+      "verified_utc": "2026-12-16T16:19:33Z",
       "writes_tip": "fe1d91c1a24baf73d8f60ce43856f208fd10977fc60bf552c446a8562a1d1f54"
     }
   ],
