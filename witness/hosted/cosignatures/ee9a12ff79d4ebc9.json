@@ -1,13 +1,13 @@
 {
   "kind": "static-log-cosignature",
   "log_url": "https://dancenitra.github.io/inspeximus-log",
-  "n_writes": 244,
-  "observed_utc": "2026-12-20T11:09:01Z",
+  "n_writes": 248,
+  "observed_utc": "2026-12-21T13:32:08Z",
   "scope": "This says one witness saw this exact head and that it extends what the same witness saw before. It does NOT say any entry is true, and it cannot see a different history shown to somebody else between visits.",
-  "signature": "d75c7b39497e13448652a63a35f2ad49206c0c2566ca384ebe607e4353f8dab7af999f5fee51c928283b2f53ac3bf0ab92110f306dad24f1454f3a6248d92f0b",
-  "sth_hash": "84dccb124bad887c14eb322d24283dabdad52f37f02a207d74696bbd1f2f4c3d",
+  "signature": "cfa076f6afd00e52d65fa57d98efd2d83495272a0e86f607cd156a1448c3d494d4efb15aae41fb8406e907f0b183b030b153c1a895b30d6ae5fb5af6f4fc8f01",
+  "sth_hash": "d687156aff8369275d1fe4e8b0fa3ca9884d07cb54554d86d14d925d589845c3",
   "verdict": "EXTENDS",
   "witness_name": "agora CI (SAME OWNER as the hosted log, not an independent witness)",
   "witness_pubkey": "ee9a12ff79d4ebc999c83857b9b8316fa5ccd104a30a94c3d8f262f69e4f3aac",
-  "writes_tip": "239a324ca3c8006df62f59ff7f84ed3c89bcf59098f3f37bce27b4e17dc3d77a"
+  "writes_tip": "19d9bd0d64a30d29d038e2b5020a82310af413260add58778c3fd0bd3d4c2fef"
 }
