@@ -1,0 +1,161 @@
+{
+ "inspeximus": "3.27.0",
+ "core.autocrlf=false": {
+  "before the edit": {
+   "relative path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "relative path, receiver": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, receiver": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   }
+  },
+  "same HEAD": true,
+  "after the edit": {
+   "relative path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "relative path, receiver": {
+    "check_sources": {
+     "DRIFTED": 2
+    },
+    "recall": {
+     "keys are case-insensitive": "DRIFTED",
+     "sibling reverses the key": "DRIFTED"
+    }
+   },
+   "absolute path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, receiver": {
+    "check_sources": {
+     "DRIFTED": 2
+    },
+    "recall": {
+     "keys are case-insensitive": "DRIFTED",
+     "sibling reverses the key": "DRIFTED"
+    }
+   }
+  }
+ },
+ "core.autocrlf=true": {
+  "before the edit": {
+   "relative path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "relative path, receiver": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, receiver": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   }
+  },
+  "same HEAD": true,
+  "after the edit": {
+   "relative path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "relative path, receiver": {
+    "check_sources": {
+     "DRIFTED": 2
+    },
+    "recall": {
+     "keys are case-insensitive": "DRIFTED",
+     "sibling reverses the key": "DRIFTED"
+    }
+   },
+   "absolute path, sender": {
+    "check_sources": {
+     "FRESH": 2
+    },
+    "recall": {
+     "keys are case-insensitive": null,
+     "sibling reverses the key": null
+    }
+   },
+   "absolute path, receiver": {
+    "check_sources": {
+     "DRIFTED": 2
+    },
+    "recall": {
+     "keys are case-insensitive": "DRIFTED",
+     "sibling reverses the key": "DRIFTED"
+    }
+   }
+  }
+ }
+}
