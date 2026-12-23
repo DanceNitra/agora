@@ -1,0 +1,135 @@
+{
+ "camel": "7e3ff3b41f71c4bd0dd51efd5ed2c897ffdf199f",
+ "assembly": [
+  {
+   "limit": 100,
+   "k": 1,
+   "questions": 30,
+   "retrieved": 0,
+   "in_context": 0,
+   "over_limit": 30,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1010,
+    1010
+   ]
+  },
+  {
+   "limit": 500,
+   "k": 1,
+   "questions": 30,
+   "retrieved": 0,
+   "in_context": 0,
+   "over_limit": 30,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1010,
+    1010
+   ]
+  },
+  {
+   "limit": 2000,
+   "k": 1,
+   "questions": 30,
+   "retrieved": 0,
+   "in_context": 0,
+   "over_limit": 0,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1010,
+    1010
+   ]
+  },
+  {
+   "limit": 8000,
+   "k": 1,
+   "questions": 30,
+   "retrieved": 0,
+   "in_context": 0,
+   "over_limit": 0,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1010,
+    1010
+   ]
+  },
+  {
+   "limit": 100,
+   "k": 3,
+   "questions": 30,
+   "retrieved": 30,
+   "in_context": 30,
+   "over_limit": 30,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1020,
+    1020
+   ]
+  },
+  {
+   "limit": 500,
+   "k": 3,
+   "questions": 30,
+   "retrieved": 30,
+   "in_context": 30,
+   "over_limit": 30,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1020,
+    1020
+   ]
+  },
+  {
+   "limit": 2000,
+   "k": 3,
+   "questions": 30,
+   "retrieved": 30,
+   "in_context": 30,
+   "over_limit": 0,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1020,
+    1020
+   ]
+  },
+  {
+   "limit": 8000,
+   "k": 3,
+   "questions": 30,
+   "retrieved": 30,
+   "in_context": 30,
+   "over_limit": 0,
+   "question_retrieved_as_memory": 30,
+   "question_twice_in_context": 30,
+   "tokens": [
+    1020,
+    1020
+   ]
+  }
+ ],
+ "summarization": [
+  {
+   "threshold": 100,
+   "summarizations": 0,
+   "vectors_before": 32,
+   "vectors_after": 32,
+   "facts_found_before": 30,
+   "facts_found_after": 30
+  },
+  {
+   "threshold": 10,
+   "summarizations": 1,
+   "vectors_before": 32,
+   "vectors_after": 3,
+   "facts_found_before": 30,
+   "facts_found_after": 0
+  }
+ ]
+}
