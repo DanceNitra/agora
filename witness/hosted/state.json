@@ -6,9 +6,9 @@
     "writes_tip": "ea1864749e1c106324a9b4d62fd96370057d9084804b7422022b77e5ffc186ca"
   },
   "https://dancenitra.github.io/inspeximus-log": {
-    "n_writes": 256,
-    "seen_utc": "2026-12-29T13:57:49Z",
-    "sth_hash": "0e1c9237201d9b5e84af8e926dbb412ec3ea53ecad5a4c6233894b38aa9230ef",
-    "writes_tip": "d3d8c15e025b3bf486ff511118d7801ef321bdf711678348dcf1cb2f6c58a41c"
+    "n_writes": 259,
+    "seen_utc": "2026-12-30T13:09:44Z",
+    "sth_hash": "d9ea40bfd47b0a1ab231920ed6d38faf840d8bdb174c8e222713221ef1ad1a80",
+    "writes_tip": "92ad85555d015e21486f3fe4b9fc1cf9c85fa0e425b08875047387413955108a"
   }
 }
